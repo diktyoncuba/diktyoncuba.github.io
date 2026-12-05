@@ -261,7 +261,7 @@ Dado que las ISP pueden analizar en profundidad el tráfico de paquetes (mediant
 
 Por ejemplo *Snowflake* esconde la conexión Tor en una conexión al protocolo WebRTC (protocolo utilizado en video streaming). Primero, es necesario que personas voluntarias, sin restricción a la red de Tor, se intalen el plugin *Snowflake* en su navegador. De esta manera, se creará una conexión de protocolo WebRTC entre el ordenador de la persona que sufre restricciones y el ordenador de la persona voluntaria. Permitiendo así esconder a la ISP restrictora el tráfico de la red de Tor dentro de una conexión WebRTC, como si estubieran haciendo una videollamada. Las voluntarias actúan como *relays* temporales, facilitando el acceso a la red Tor de aquellas que enfrentan restricciones de censura.
 
-## Test de OONI
+### Test de OONI
 
 OONI realiza la prueba de accesibilidad a cuatro servicios que permiten el funcionamiento de Tor, son los siguientes:
 
@@ -275,31 +275,31 @@ OONI realiza la prueba de accesibilidad a cuatro servicios que permiten el funci
 
 Como veremos a continuación, en las pruebas realizadas durante este trimestre se observó un bloqueo a muchos de los nodos que permiten el funcionamiento de la red de Tor, afectando de diferentes formas a alguno de los cuatro servicios nombrados.
 
-## Test a los retransmisores de Tor
+### Test a los retransmisores de Tor
 
 Al examinar específicamente el resultado de este servicio en la [prueba de OONI realizada el día 25 de septiembre](https://explorer.ooni.org/es/m/20230925141151.905641_CU_tor_eced6f01ca2e54d4), se puede observar que el puerto de autoridad de directorio tiene disponibles 10 servidores, de los cuales solo uno se muestra accesible.
 
 ![Imagen 10](imagen-10.jpg)
 
-## Test a los puentes de Tor
+### Test a los puentes de Tor
 
 Para el servicio “OR port” no se muestra disponible ningún nodo para realizar un puente a través de él, como lo muestra la [prueba de OONI realizada el 15 de noviembre](https://explorer.ooni.org/es/m/20231115231500.286236_CU_tor_97fe125c70faac8d).
 
 ![Imagen 11](imagen-11.jpg)
 
-## Test a los clientes de Tor
+### Test a los clientes de Tor
 
 Al examinar los test de Tor de los meses septiembre, octubre y noviembre en detalle, observamos que en múltiples mediciones se presentó una notación "0/10 OK" que muestran que 0 nodos de 10 son accesibles en referencia a las Autoridades del Directorio Tor.
 
 ![Imagen 12](imagen-12.jpg)
 
-## Test al protocolo obfs4
+### Test al protocolo obfs4
 
 Para el protocolo obfs4 se muestra una mejor situación aunque también sufre de censura. En el test de OONI efectuado el 1 de octubre de los 15 nodos disponibles, 11 se encuentran accesibles y 4 de ellos son inaccesibles. Lo que significa que pueden ser alcanzados y utilizados para enrutar el tráfico de forma exitosa. Sin embargo, también se señala que cuatro de estos nodos son inaccesibles, lo que indica que enfrentan algún tipo de restricción o bloqueo, posiblemente como resultado de intentos de censura.
 
 ![Imagen 13](imagen-13.jpg)
 
-## Resultados escritos en JSON de las mediciones de OONI
+### Resultados escritos en JSON de las mediciones de OONI
 
 En el [resultado de OONI al test de Tor el 25 de septiembre](https://explorer.ooni.org/es/m/20230925141151.905641_CU_tor_eced6f01ca2e54d4) vemos que la conexión al relay con dirección IP 128.31.0.39 y puerto 9101 ha dado como mensaje de error “conexión rechazada” cuando trataba conectarse al puerto de la Autoridad del Directorio del servicio Onion Router. Más específicamente nos dice que se rechaza la conexión durante el handshake de TCP tal y como observamos en esta imagen del resultado.
 
@@ -313,7 +313,7 @@ La conexión al relay con la dirección IP 131.188.40.189 y puerto 443 resultó 
 
 En la prueba de OONI del 25 de septiembre hemos visto en estos dos resultados correspondientes a los nodos *moria1* y *gabelmoo* el primero nos da “connection_refused” y en el segundo obtenemos un “generic_timeout_error”. Los demás nodos que utilizan este servicio que analizamos (“or_port_dirauth”), *Faravahar*, *maatuska*, *dannenberg*, *longclaw*, *bastet* y *dizum*, coinciden con el nodo *gabelmoo* y dan “generic_timeout_error”.
 
-## Resultado trimestral del test de Tor
+### Resultado trimestral del test de Tor
 
 La siguiente gráfica muestra los resultados de OONI a los test de Tor durante el trimestre de estudio. Se encontraron anomalias en 52 de las 88 mediciones realizadas entre el 1 de septiembre y el 30 de octubre.
 
