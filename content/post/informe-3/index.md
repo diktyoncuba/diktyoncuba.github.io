@@ -243,7 +243,7 @@ Lo mismo pasa con las peticiones HTTPS a los otros 31 dominios que OONI cataloga
 
 En todas las capturas realizadas nunca hemos visto el código de estado HTTP que corresponde a bloqueos por motivos legales, el 451. Por lo tanto, esta censura no ha sido realizada bajo mandato judicial y además nos hace creer que el problema reside en el servidor de destino.
 
-## Bloqueo en Cuba a la herramienta de elusión de censura Tor
+## Tor: bloqueo en Cuba
 
 En el transcurso de los meses septiembre, octubre y noviembre hemos llevado a cabo una serie de mediciones, utilizando la prueba “evasión” de OONI Probe para evaluar la accesibilidad a la red de Tor en Cuba. Los resultados obtenidos demuestran que el acceso a Tor está bloqueado en el país.
 
